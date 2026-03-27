@@ -4,7 +4,7 @@ Aspiring developer with an interest in AI, Python, and practical software soluti
 
 ## About me
 - Based in Linz, Austria
-- Future Artificial Intelligence student at JKU Linz
+- Artificial Intelligence student at JKU Linz
 - Interested in software development and AI
 - Built a Telegram bot and desktop application for school bus schedule management
 
